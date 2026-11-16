@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #181b20;
+  color: #d7d7df;
+}
+
+.App {
+  padding: 2rem;
+}
+
+.App-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #2c2f36;
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+}
+
+.App-content {
+  display: grid;
+  grid-template-columns: 1fr 0.6fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  align-items: start;
+}
+
+.App-intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 2rem;
+  border: 1px solid #2c2f36;
+  border-radius: 0.5rem;
+  min-height: 40rem;
+  p {
+    font-size: 1.2rem;
+    color: #a4a4b8;
+  }
+}
+
+.App-sidebar {
+  padding: 2rem;
+  border: 1px solid #14161b;
+  border-radius: 0.5rem;
+  background-color: #25272b;
+  h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+}
+
+.generate-button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #36343a;
+  color: #fff;
+  border: solid 1px #050607;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #052888;
+  }
+}
+
+@media (max-width: 900px) {
+  .App {
+    padding: 24px;
+  }
+
+  .App-content {
+    grid-template-columns: 1fr;
+  }
+
+  .App-intro {
+    min-height: 450px;
+  }
+}
+
+@media (max-width: 500px) {
+  .App {
+    padding: 16px;
+  }
+
+  .App-header h1 {
+    font-size: 23px;
+  }
+
+  .App-intro {
+    min-height: 350px;
+  }
+}
