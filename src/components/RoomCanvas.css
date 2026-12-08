@@ -1,0 +1,24 @@
+.Map-grid {
+    display: grid;
+    background-color: rgb(100, 99, 99);
+    gap: 1px;
+    padding: 1px;
+    width: fit-content;
+}
+
+.Map-tile {
+  height: 2rem;
+  width: 2rem;
+}
+
+.room-tile--wall {
+  background-color: #4b5563;
+}
+
+.room-tile--floor {
+  background-color: #6e6158;
+}
+
+.room-tile--door {
+    background-color: #702f06;
+}

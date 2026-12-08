@@ -1,6 +1,16 @@
 import './App.css' 
+import { useState } from 'react'
+import { generateRandomRoom } from './engine/room'
+import RoomCanvas from './components/RoomCanvas';
 
 function App() {
+  const [rooms, setRooms] = useState( ()=> generateRandomRoom(20,15));
+
+    function handleGenerateRoom() {
+        const newRoom = generateRandomRoom(20, 15)
+        setRooms(newRoom)
+    }
+
   return (
     <main className="App">
       <header className="App-header">
@@ -9,11 +19,11 @@ function App() {
 
       <section className="App-content">
         <div className="App-intro">
-          <p>Current Rooms</p>
+          <RoomCanvas room={rooms} />
         </div>
         <aside className="App-sidebar">
           <h2>Generation Options</h2>
-          <button className="generate-button">Generate Room</button>
+          <button onClick={handleGenerateRoom} className="generate-button">Generate Room</button>
         </aside>
       </section>
 
